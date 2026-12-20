@@ -81,6 +81,8 @@ export const skillGroups = [
     items: [
       "Kotlin Multiplatform",
       "Compose Multiplatform",
+      "Android Development",
+      "iOS Development",
       "Ktor",
       "HTML",
       "CSS",
