@@ -13,10 +13,24 @@ export const profile = {
 export const navLinks = [
   { href: "#about", label: "About" },
   { href: "#skills", label: "Skills" },
+  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#achievements", label: "Achievements" },
   { href: "#education", label: "Education" },
   { href: "#contact", label: "Contact" },
+];
+
+export const experience = [
+  {
+    company: "Markovate Technologies",
+    role: "Machine Learning Intern",
+    period: "Nov 2026 – Present",
+    highlights: [
+      "Working on software development and machine learning related tasks in a professional development environment",
+      "Applying Python and Machine Learning concepts to practical development tasks",
+      "Collaborating with team members to understand requirements, implement features, and resolve technical issues",
+    ],
+  },
 ];
 
 export const skillGroups = [
@@ -99,6 +113,33 @@ export const skillGroups = [
 ];
 
 export const projects = [
+  {
+    title: "Research Paper Assistant",
+    period: "June 2026 – July 2026",
+    description:
+      "An end-to-end RAG application for uploading research documents and asking questions with citation-grounded answers.",
+    highlights: [
+      "Built hybrid retrieval with FAISS, BGE-Small embeddings, BM25, and Reciprocal Rank Fusion (RRF)",
+      "Added cross-encoder reranking and Groq API-powered LLM inference with document and page-level citations",
+      "Developed a Streamlit interface for document ingestion, querying, source visualization, and retrieval evaluation; benchmarked on 28 questions using Recall@K and MRR",
+    ],
+    tech: ["Python", "FAISS", "BM25", "Qwen", "Groq API", "Streamlit"],
+    github: null,
+    live: null,
+  },
+  {
+    title: "EmoSpeak — Emotion-Adaptive Prosody Generation for Voice Cloning",
+    period: "AI/ML contribution",
+    description:
+      "Contributed to the AI/ML component for emotion-adaptive prosody generation in a voice-cloning project.",
+    highlights: [
+      "Focused on the machine learning and AI portion of the project",
+    ],
+    tech: ["AI", "Machine Learning", "Speech Technology"],
+    github:
+      "https://github.com/jasleenjk07/EmoSpeak-Emotion-Adaptive-Prosody-Generation-for-Voice-Cloning",
+    live: null,
+  },
   {
     title: "IntenseOS Air Mouse",
     period: "May 2026 – Present",
